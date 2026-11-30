@@ -54,13 +54,17 @@ jobs:
           }
           hashes = {key: hashlib.sha256(path.read_bytes()).hexdigest() for key, path in inputs.items()}
           nominal = json.loads(inputs["frozen_results_sha256"].read_bytes())["thresholds"]
-          for name in ("stress_test_results.json", "selective_validation_results.json"):
+          for name in (
+              "stress_test_results.json",
+              "selective_validation_results.json",
+              "st1_conditional_validation_results.json",
+          ):
               path = Path("stress_test") / name
               result = json.loads(path.read_bytes())
               for key, value in hashes.items():
                   if result[key] != value:
                       raise SystemExit(f"{path}: {key} does not match the frozen benchmark")
-              if name == "selective_validation_results.json":
+              if name in ("selective_validation_results.json", "st1_conditional_validation_results.json"):
                   expected = {key: nominal[key] for key in ("nonnull_99", "st1_95", "st2_95")}
                   if result["thresholds"] != expected:
                       raise SystemExit(f"{path}: thresholds do not match the frozen benchmark")

@@ -1,0 +1,497 @@
+{
+  "thresholds": {
+    "nonnull_99": 26.543283956609308,
+    "st1_95": 36.279170974003485,
+    "st2_95": 5.587292863172837
+  },
+  "causal_validation_seed": 70234,
+  "n_draws_per_history": 240,
+  "histories": [
+    {
+      "noise_stream": "validation-causal-0",
+      "marginal_st1_false_rejection": {
+        "n": 0,
+        "denominator": 240,
+        "fraction": 0.0,
+        "wilson_95": [
+          0.0,
+          0.015753919941558815
+        ]
+      },
+      "nonnull_entry": {
+        "n": 240,
+        "denominator": 240,
+        "fraction": 1.0,
+        "wilson_95": [
+          0.9842460800584412,
+          1.0
+        ]
+      },
+      "conditional_st1_false_rejection": {
+        "n": 0,
+        "denominator": 240,
+        "fraction": 0.0,
+        "wilson_95": [
+          0.0,
+          0.015753919941558815
+        ]
+      }
+    },
+    {
+      "noise_stream": "validation-causal-1",
+      "marginal_st1_false_rejection": {
+        "n": 0,
+        "denominator": 240,
+        "fraction": 0.0,
+        "wilson_95": [
+          0.0,
+          0.015753919941558815
+        ]
+      },
+      "nonnull_entry": {
+        "n": 237,
+        "denominator": 240,
+        "fraction": 0.9875,
+        "wilson_95": [
+          0.9638999953789512,
+          0.9957399326780291
+        ]
+      },
+      "conditional_st1_false_rejection": {
+        "n": 0,
+        "denominator": 237,
+        "fraction": 0.0,
+        "wilson_95": [
+          0.0,
+          0.01595015592209181
+        ]
+      }
+    },
+    {
+      "noise_stream": "validation-causal-2",
+      "marginal_st1_false_rejection": {
+        "n": 0,
+        "denominator": 240,
+        "fraction": 0.0,
+        "wilson_95": [
+          0.0,
+          0.015753919941558815
+        ]
+      },
+      "nonnull_entry": {
+        "n": 240,
+        "denominator": 240,
+        "fraction": 1.0,
+        "wilson_95": [
+          0.9842460800584412,
+          1.0
+        ]
+      },
+      "conditional_st1_false_rejection": {
+        "n": 0,
+        "denominator": 240,
+        "fraction": 0.0,
+        "wilson_95": [
+          0.0,
+          0.015753919941558815
+        ]
+      }
+    },
+    {
+      "noise_stream": "validation-causal-3",
+      "marginal_st1_false_rejection": {
+        "n": 0,
+        "denominator": 240,
+        "fraction": 0.0,
+        "wilson_95": [
+          0.0,
+          0.015753919941558815
+        ]
+      },
+      "nonnull_entry": {
+        "n": 240,
+        "denominator": 240,
+        "fraction": 1.0,
+        "wilson_95": [
+          0.9842460800584412,
+          1.0
+        ]
+      },
+      "conditional_st1_false_rejection": {
+        "n": 0,
+        "denominator": 240,
+        "fraction": 0.0,
+        "wilson_95": [
+          0.0,
+          0.015753919941558815
+        ]
+      }
+    },
+    {
+      "noise_stream": "validation-causal-4",
+      "marginal_st1_false_rejection": {
+        "n": 0,
+        "denominator": 240,
+        "fraction": 0.0,
+        "wilson_95": [
+          0.0,
+          0.015753919941558815
+        ]
+      },
+      "nonnull_entry": {
+        "n": 240,
+        "denominator": 240,
+        "fraction": 1.0,
+        "wilson_95": [
+          0.9842460800584412,
+          1.0
+        ]
+      },
+      "conditional_st1_false_rejection": {
+        "n": 0,
+        "denominator": 240,
+        "fraction": 0.0,
+        "wilson_95": [
+          0.0,
+          0.015753919941558815
+        ]
+      }
+    },
+    {
+      "noise_stream": "validation-causal-5",
+      "marginal_st1_false_rejection": {
+        "n": 0,
+        "denominator": 240,
+        "fraction": 0.0,
+        "wilson_95": [
+          0.0,
+          0.015753919941558815
+        ]
+      },
+      "nonnull_entry": {
+        "n": 240,
+        "denominator": 240,
+        "fraction": 1.0,
+        "wilson_95": [
+          0.9842460800584412,
+          1.0
+        ]
+      },
+      "conditional_st1_false_rejection": {
+        "n": 0,
+        "denominator": 240,
+        "fraction": 0.0,
+        "wilson_95": [
+          0.0,
+          0.015753919941558815
+        ]
+      }
+    },
+    {
+      "noise_stream": "validation-causal-6",
+      "marginal_st1_false_rejection": {
+        "n": 0,
+        "denominator": 240,
+        "fraction": 0.0,
+        "wilson_95": [
+          0.0,
+          0.015753919941558815
+        ]
+      },
+      "nonnull_entry": {
+        "n": 240,
+        "denominator": 240,
+        "fraction": 1.0,
+        "wilson_95": [
+          0.9842460800584412,
+          1.0
+        ]
+      },
+      "conditional_st1_false_rejection": {
+        "n": 0,
+        "denominator": 240,
+        "fraction": 0.0,
+        "wilson_95": [
+          0.0,
+          0.015753919941558815
+        ]
+      }
+    },
+    {
+      "noise_stream": "validation-causal-7",
+      "marginal_st1_false_rejection": {
+        "n": 0,
+        "denominator": 240,
+        "fraction": 0.0,
+        "wilson_95": [
+          0.0,
+          0.015753919941558815
+        ]
+      },
+      "nonnull_entry": {
+        "n": 240,
+        "denominator": 240,
+        "fraction": 1.0,
+        "wilson_95": [
+          0.9842460800584412,
+          1.0
+        ]
+      },
+      "conditional_st1_false_rejection": {
+        "n": 0,
+        "denominator": 240,
+        "fraction": 0.0,
+        "wilson_95": [
+          0.0,
+          0.015753919941558815
+        ]
+      }
+    },
+    {
+      "noise_stream": "validation-causal-8",
+      "marginal_st1_false_rejection": {
+        "n": 0,
+        "denominator": 240,
+        "fraction": 0.0,
+        "wilson_95": [
+          0.0,
+          0.015753919941558815
+        ]
+      },
+      "nonnull_entry": {
+        "n": 133,
+        "denominator": 240,
+        "fraction": 0.5541666666666667,
+        "wilson_95": [
+          0.490919533721299,
+          0.6157071249516988
+        ]
+      },
+      "conditional_st1_false_rejection": {
+        "n": 0,
+        "denominator": 133,
+        "fraction": 0.0,
+        "wilson_95": [
+          0.0,
+          0.02807233168807166
+        ]
+      }
+    },
+    {
+      "noise_stream": "validation-causal-9",
+      "marginal_st1_false_rejection": {
+        "n": 0,
+        "denominator": 240,
+        "fraction": 0.0,
+        "wilson_95": [
+          0.0,
+          0.015753919941558815
+        ]
+      },
+      "nonnull_entry": {
+        "n": 240,
+        "denominator": 240,
+        "fraction": 1.0,
+        "wilson_95": [
+          0.9842460800584412,
+          1.0
+        ]
+      },
+      "conditional_st1_false_rejection": {
+        "n": 0,
+        "denominator": 240,
+        "fraction": 0.0,
+        "wilson_95": [
+          0.0,
+          0.015753919941558815
+        ]
+      }
+    },
+    {
+      "noise_stream": "validation-causal-10",
+      "marginal_st1_false_rejection": {
+        "n": 0,
+        "denominator": 240,
+        "fraction": 0.0,
+        "wilson_95": [
+          0.0,
+          0.015753919941558815
+        ]
+      },
+      "nonnull_entry": {
+        "n": 240,
+        "denominator": 240,
+        "fraction": 1.0,
+        "wilson_95": [
+          0.9842460800584412,
+          1.0
+        ]
+      },
+      "conditional_st1_false_rejection": {
+        "n": 0,
+        "denominator": 240,
+        "fraction": 0.0,
+        "wilson_95": [
+          0.0,
+          0.015753919941558815
+        ]
+      }
+    },
+    {
+      "noise_stream": "validation-causal-11",
+      "marginal_st1_false_rejection": {
+        "n": 15,
+        "denominator": 240,
+        "fraction": 0.0625,
+        "wilson_95": [
+          0.03823811719647034,
+          0.10054656275239364
+        ]
+      },
+      "nonnull_entry": {
+        "n": 240,
+        "denominator": 240,
+        "fraction": 1.0,
+        "wilson_95": [
+          0.9842460800584412,
+          1.0
+        ]
+      },
+      "conditional_st1_false_rejection": {
+        "n": 15,
+        "denominator": 240,
+        "fraction": 0.0625,
+        "wilson_95": [
+          0.03823811719647034,
+          0.10054656275239364
+        ]
+      }
+    },
+    {
+      "noise_stream": "validation-causal-12",
+      "marginal_st1_false_rejection": {
+        "n": 0,
+        "denominator": 240,
+        "fraction": 0.0,
+        "wilson_95": [
+          0.0,
+          0.015753919941558815
+        ]
+      },
+      "nonnull_entry": {
+        "n": 240,
+        "denominator": 240,
+        "fraction": 1.0,
+        "wilson_95": [
+          0.9842460800584412,
+          1.0
+        ]
+      },
+      "conditional_st1_false_rejection": {
+        "n": 0,
+        "denominator": 240,
+        "fraction": 0.0,
+        "wilson_95": [
+          0.0,
+          0.015753919941558815
+        ]
+      }
+    },
+    {
+      "noise_stream": "validation-causal-13",
+      "marginal_st1_false_rejection": {
+        "n": 0,
+        "denominator": 240,
+        "fraction": 0.0,
+        "wilson_95": [
+          0.0,
+          0.015753919941558815
+        ]
+      },
+      "nonnull_entry": {
+        "n": 240,
+        "denominator": 240,
+        "fraction": 1.0,
+        "wilson_95": [
+          0.9842460800584412,
+          1.0
+        ]
+      },
+      "conditional_st1_false_rejection": {
+        "n": 0,
+        "denominator": 240,
+        "fraction": 0.0,
+        "wilson_95": [
+          0.0,
+          0.015753919941558815
+        ]
+      }
+    },
+    {
+      "noise_stream": "validation-causal-14",
+      "marginal_st1_false_rejection": {
+        "n": 0,
+        "denominator": 240,
+        "fraction": 0.0,
+        "wilson_95": [
+          0.0,
+          0.015753919941558815
+        ]
+      },
+      "nonnull_entry": {
+        "n": 240,
+        "denominator": 240,
+        "fraction": 1.0,
+        "wilson_95": [
+          0.9842460800584412,
+          1.0
+        ]
+      },
+      "conditional_st1_false_rejection": {
+        "n": 0,
+        "denominator": 240,
+        "fraction": 0.0,
+        "wilson_95": [
+          0.0,
+          0.015753919941558815
+        ]
+      }
+    },
+    {
+      "noise_stream": "validation-causal-15",
+      "marginal_st1_false_rejection": {
+        "n": 0,
+        "denominator": 240,
+        "fraction": 0.0,
+        "wilson_95": [
+          0.0,
+          0.015753919941558815
+        ]
+      },
+      "nonnull_entry": {
+        "n": 240,
+        "denominator": 240,
+        "fraction": 1.0,
+        "wilson_95": [
+          0.9842460800584412,
+          1.0
+        ]
+      },
+      "conditional_st1_false_rejection": {
+        "n": 0,
+        "denominator": 240,
+        "fraction": 0.0,
+        "wilson_95": [
+          0.0,
+          0.015753919941558815
+        ]
+      }
+    }
+  ],
+  "frozen_benchmark_sha256": "8dd1363cc468d6198208c58e4bbf0d6f7c19d976087b708e7cf5c8459da7d9e9",
+  "frozen_results_sha256": "0e0569687e1c91ffbc838abba2ff968e03ab4bebb2f7860500be024e3b4483b7",
+  "environment": {
+    "python": "3.9.6",
+    "numpy": "2.0.2"
+  }
+}

@@ -59,6 +59,13 @@ MPLBACKEND=Agg OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 \
 See [the validation instructions](stress_test/README.md#partial-st2-entry-and-selective-mass-intervals)
 for the reporting events, denominators, and scope of the mass calibration.
 
+## ST1 false rejection after non-null entry
+
+The archive `st1_conditional_validation.zip` contains the executable and the
+per-history counts for the original 16 held-out causal histories. It reuses
+the original Gaussian draws and archived cuts. See the
+[reproduction instructions](stress_test/ST1_CONDITIONAL_VALIDATION.md).
+
 ## Environment
 
 The supplied output was generated with:

@@ -1,0 +1,31 @@
+benchmark sha256 8dd1363cc468d6198208c58e4bbf0d6f7c19d976087b708e7cf5c8459da7d9e9
+archived results sha256 0e0569687e1c91ffbc838abba2ff968e03ab4bebb2f7860500be024e3b4483b7
+Omega_m(a)/Omega_m(0.5) at a=0.3333: 1.177
+Omega_m(a)/Omega_m(0.5) at a=0.4000: 1.116
+Omega_m(a)/Omega_m(0.5) at a=0.5000: 1.000
+Omega_m(a)/Omega_m(0.5) at a=0.6667: 0.773
+cuts: {'nonnull_99': 26.543283956609308, 'st1_95': 36.279170974003485, 'st2_95': 5.587292863172837}
+tracking B=0.012 m=0.055 T_null=39.3 T_ST1=0.457 T_ST2=0.106 chiconst=0.576 chione=0.470 bestconst=(0.012,0.055) bestone=(0.012,0.04,p=0.75) class=ST1/ST2 pass | d_cont=0.086 min=(0.0135,0.0551) disc_share=0.490
+tracking B=0.012 m=0.105 T_null=23.5 T_ST1=0.274 T_ST2=0.114 chiconst=0.399 chione=0.284 bestconst=(0.012,0.105) bestone=(0.012,0.055,p=0.5) class=null | d_cont=0.034 min=(0.0138,0.1056) disc_share=0.365
+tracking B=0.012 m=0.175 T_null=10.6 T_ST1=0.060 T_ST2=0.108 chiconst=0.175 chione=0.068 bestconst=(0.012,0.14) bestone=(0.012,0.195,p=1.25) class=null | d_cont=0.010 min=(0.0140,0.1765) disc_share=0.166
+tracking B=0.024 m=0.055 T_null=158.4 T_ST1=1.848 T_ST2=0.431 chiconst=2.332 chione=1.900 bestconst=(0.024,0.055) bestone=(0.024,0.04,p=0.75) class=ST1/ST2 pass | d_cont=0.348 min=(0.0270,0.0551) disc_share=1.984
+tracking B=0.024 m=0.105 T_null=94.5 T_ST1=1.103 T_ST2=0.462 chiconst=1.609 chione=1.147 bestconst=(0.024,0.105) bestone=(0.024,0.055,p=0.5) class=ST1/ST2 pass | d_cont=0.138 min=(0.0275,0.1056) disc_share=1.471
+tracking B=0.024 m=0.175 T_null=42.4 T_ST1=0.239 T_ST2=0.435 chiconst=0.707 chione=0.272 bestconst=(0.024,0.14) bestone=(0.024,0.195,p=1.25) class=ST1/ST2 pass | d_cont=0.039 min=(0.0280,0.1765) disc_share=0.668
+tracking B=0.040 m=0.055 T_null=444.3 T_ST1=1.915 T_ST2=0.943 chiconst=3.007 chione=2.064 bestconst=(0.048,0.055) bestone=(0.048,0.105,p=1.5) class=ST1/ST2 pass | d_cont=0.981 min=(0.0450,0.0551) disc_share=2.026
+tracking B=0.040 m=0.105 T_null=264.4 T_ST1=0.061 T_ST2=0.910 chiconst=1.095 chione=0.185 bestconst=(0.048,0.105) bestone=(0.048,0.14,p=1.25) class=ST1/ST2 pass | d_cont=0.389 min=(0.0458,0.1056) disc_share=0.706
+tracking B=0.040 m=0.175 T_null=118.4 T_ST1=0.177 T_ST2=0.000 chiconst=0.269 chione=0.269 bestconst=(0.048,0.175) bestone=(0.048,0.175,p=1.0) class=ST1/ST2 pass | d_cont=0.108 min=(0.0467,0.1765) disc_share=0.160
+tracking B=0.064 m=0.055 T_null=1154.0 T_ST1=3.578 T_ST2=13.247 chiconst=17.218 chione=3.971 bestconst=(0.064,0.055) bestone=causal#108 class=ST2 fail | d_cont=2.572 min=(0.0720,0.0551) disc_share=14.646
+tracking B=0.064 m=0.105 T_null=684.3 T_ST1=0.877 T_ST2=6.208 chiconst=7.407 chione=1.200 bestconst=(0.08,0.105) bestone=(0.08,0.195,p=1.5) class=ST2 fail | d_cont=1.014 min=(0.0733,0.1057) disc_share=6.393
+tracking B=0.064 m=0.175 T_null=305.0 T_ST1=1.154 T_ST2=0.000 chiconst=1.391 chione=1.391 bestconst=(0.08,0.195) bestone=(0.08,0.195,p=1.0) class=ST1/ST2 pass | d_cont=0.280 min=(0.0748,0.1765) disc_share=1.111
+control  B=0.012 m=0.055 T_null=30.9 T_ST1=-0.007 T_ST2=0.000 chiconst=0.000 chione=0.000 bestconst=(0.012,0.055) bestone=(0.012,0.055,p=1.0) class=ST1/ST2 pass
+control  B=0.012 m=0.105 T_null=18.0 T_ST1=-0.007 T_ST2=0.000 chiconst=0.000 chione=0.000 bestconst=(0.012,0.105) bestone=(0.012,0.105,p=1.0) class=null
+control  B=0.012 m=0.175 T_null=7.9 T_ST1=-0.006 T_ST2=0.000 chiconst=-0.000 chione=-0.000 bestconst=(0.012,0.175) bestone=(0.012,0.175,p=1.0) class=null
+control  B=0.024 m=0.055 T_null=124.6 T_ST1=-0.029 T_ST2=0.000 chiconst=0.000 chione=0.000 bestconst=(0.024,0.055) bestone=(0.024,0.055,p=1.0) class=ST1/ST2 pass
+control  B=0.024 m=0.105 T_null=72.3 T_ST1=-0.029 T_ST2=0.000 chiconst=0.000 chione=0.000 bestconst=(0.024,0.105) bestone=(0.024,0.105,p=1.0) class=ST1/ST2 pass
+control  B=0.024 m=0.175 T_null=31.6 T_ST1=-0.024 T_ST2=0.000 chiconst=-0.000 chione=-0.000 bestconst=(0.024,0.175) bestone=(0.024,0.175,p=1.0) class=ST1/ST2 pass
+control  B=0.040 m=0.055 T_null=349.2 T_ST1=-0.082 T_ST2=0.000 chiconst=0.000 chione=0.000 bestconst=(0.04,0.055) bestone=(0.04,0.055,p=1.0) class=ST1/ST2 pass
+control  B=0.040 m=0.105 T_null=202.1 T_ST1=-0.081 T_ST2=0.000 chiconst=-0.000 chione=-0.000 bestconst=(0.04,0.105) bestone=(0.04,0.105,p=1.0) class=ST1/ST2 pass
+control  B=0.040 m=0.175 T_null=88.1 T_ST1=-0.066 T_ST2=0.000 chiconst=-0.000 chione=-0.000 bestconst=(0.04,0.175) bestone=(0.04,0.175,p=1.0) class=ST1/ST2 pass
+control  B=0.064 m=0.055 T_null=905.9 T_ST1=-0.213 T_ST2=0.000 chiconst=0.000 chione=0.000 bestconst=(0.064,0.055) bestone=(0.064,0.055,p=1.0) class=ST1/ST2 pass
+control  B=0.064 m=0.105 T_null=522.4 T_ST1=-0.211 T_ST2=0.000 chiconst=-0.000 chione=-0.000 bestconst=(0.064,0.105) bestone=(0.064,0.105,p=1.0) class=ST1/ST2 pass
+control  B=0.064 m=0.175 T_null=226.8 T_ST1=-0.171 T_ST2=0.000 chiconst=-0.000 chione=-0.000 bestconst=(0.064,0.175) bestone=(0.064,0.175,p=1.0) class=ST1/ST2 pass

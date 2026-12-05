@@ -66,6 +66,13 @@ per-history counts for the original 16 held-out causal histories. It reuses
 the original Gaussian draws and archived cuts. See the
 [reproduction instructions](stress_test/ST1_CONDITIONAL_VALIDATION.md).
 
+## Noiseless ST2 diagnostic for a matter-tracking amplitude
+
+The supplemental archive `omega_m_tracking_noiseless.zip` contains the
+executable, the recorded output, and the frozen inputs needed to reproduce
+the 12 tracking injections and constant-history controls. See the
+[reproduction instructions](stress_test/OMEGA_M_TRACKING.md).
+
 ## Environment
 
 The supplied output was generated with:
